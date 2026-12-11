@@ -1,0 +1,5 @@
+{{- $logo := resources.Get . -}}
+{{- if ne $logo.MediaType.SubType "svg" -}}
+    {{- $logo = $logo.Fit "100x50 webp" -}}
+{{- end -}}
+{{- return $logo.RelPermalink -}}
