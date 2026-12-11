@@ -5,9 +5,52 @@
   },
   "articleTitle": {
     "en": "Living Legacies. Protecting Heritage. Building Hope",
-    "fr": "Héritages vivants. Protéger le patrimoine. Construire l'espoir"
+    "fr": "Héritages vivants : Préserver le patrimoine, restaurer l’espoir"
   },
-  "img": [],
+  "img": [
+    {
+      "src": "/img/projects/2026aliphlouvreabudhabi/1000094965.jpg",
+      "caption": {
+        "en": "Entrance of the exhibition",
+        "fr": "Entrée de l'exposition"
+      }
+    },
+    {
+      "src": "/img/projects/2026aliphlouvreabudhabi/1000094863.jpg",
+      "caption": {
+        "en": "Exhibition section",
+        "fr": "Section d'exposition"
+      }
+    },
+    {
+      "src": "/img/projects/2026aliphlouvreabudhabi/1000094872.jpg",
+      "caption": {
+        "en": "Exhibition section (Angkor Wat, Cambodia)",
+        "fr": "Section d'exposition (Angkor Wat, Cambodge)"
+      }
+    },
+    {
+      "src": "/img/projects/2026aliphlouvreabudhabi/1000094960.jpg",
+      "caption": {
+        "en": "Exhibition section",
+        "fr": "Section d'exposition"
+      }
+    },
+    {
+      "src": "/img/projects/2026aliphlouvreabudhabi/agadez_15.0006.png",
+      "caption": {
+        "en": "Vidéo capture of the Agadez (Niger) model",
+        "fr": "Capture vidéo du modèle d'Agadez (Niger)"
+      }
+    },
+    {
+      "src": "/img/projects/2026aliphlouvreabudhabi/1000094881.jpg",
+      "caption": {
+        "en": "Exhibition section",
+        "fr": "Section d'exposition"
+      }
+    }
+  ],
   "articleDate": {
     "en": "11. 2026",
     "fr": "11. 2026"
@@ -19,18 +62,19 @@
   },
   "thumbnailTitle": {
     "en": "Living Legacies. Protecting Heritage. Building Hope",
-    "fr": "Titre de la miniature"
+    "fr": "Héritages vivants : Préserver le patrimoine, restaurer l’espoir"
   },
   "thumbnail": "/img/projects/2026aliphlouvreabudhabi/08_maincam.0041.png",
   "text": {
     "en": "Living Legacies tells stories of how people in some of the world’s most complex environments work to protect, restore, and safeguard their cultural heritage. Featuring artefacts on loan from diverse international cultural institutions and ALIPH’s grantee partners, the exhibition will guide visitors through a multi-sensory, immersive experience displaying projections and testimonies. The exhibition is curated by Magdalena Ruiz, Senior Curator at Louvre Abu Dhabi, Dr. Sandra Bialystok and Dr. Bastien Varoutsikos from the ALIPH Foundation, assisted by Amaryllis Maria Georges, Senior Curatorial Assistant at Louvre Abu Dhabi. Immersive audiovisual content produced by Iconem. ",
-    "fr": "test"
+    "fr": "Organisée par le Louvre Abu Dhabi et la Fondation ALIPH (Alliance internationale pour la protection du patrimoine), l’exposition Héritages vivants : Préserver le patrimoine, restaurer l’espoir met en lumière les efforts déployés par des personnes vivant dans certains des contextes les plus complexes au monde pour protéger, restaurer et préserver leur patrimoine culturel.  Réunissant des objets prêtés par diverses institutions culturelles internationales ainsi que par les partenaires bénéficiaires du soutien de la Fondation ALIPH, l’exposition propose aux visiteurs un parcours multisensoriel et immersif ponctué de projections et de témoignages.  L’exposition est placée sous le commissariat de la Dr Magdalena Ruiz, conservatrice principale au Louvre Abu Dhabi, la Dr Sandra Bialystok et le Dr Bastien Varoutsikos de la Fondation ALIPH avec le soutien d’Amaryllis Maria Georges, assistante principale de conservation au Louvre Abu Dhabi."
   },
   "highlighted": false,
   "thumbnailDate": {
-    "en": "",
-    "fr": ""
+    "en": "2026",
+    "fr": "2026"
   },
+  "video": [],
   "actors": {
     "en": "Aliph, Agence France-Muséums, Louvre Abu Dhabi",
     "fr": "Aliph, Agence France-Muséums, Louvre Abu Dhabi",
