@@ -1,0 +1,49 @@
+{
+  "thumbnailLocation": {
+    "en": "Cité de l'architecture et du patrimoine",
+    "fr": "Cité de l'architecture et du patrimoine"
+  },
+  "articleTitle": {
+    "en": "Augmented Architecture permanent digital features",
+    "fr": "Dispositifs numériques Architecture Augmentée"
+  },
+  "img": [
+    {
+      "src": "/img/projects/2024architectureaugmentéecapa/couverture-1-.webp",
+      "caption": {
+        "en": "3D rendering of the hôtel Biron feature",
+        "fr": "Modélisation 3D du dispositif sur l'hôtel Biron"
+      }
+    }
+  ],
+  "articleDate": {
+    "en": "05. 2025",
+    "fr": "12. 2026"
+  },
+  "modalID": "2024architectureaugmenteecapa",
+  "articleLocation": {
+    "en": "Cité de l'architecture et du patrimoine",
+    "fr": "Cité de l'architecture et du patrimoine"
+  },
+  "thumbnailTitle": {
+    "en": "Augmented Architecture permanent digital features",
+    "fr": "Dispositifs numériques Architecture Augmentée"
+  },
+  "thumbnail": "/img/projects/2024architectureaugmentéecapa/couverture-1-.webp",
+  "text": {
+    "en": "For Architecture Augmented, we partnered with the Cité de l’Architecture et du Patrimoine to create a high-definition 3D model of the Romanesque church of Saint-Martin de Vic in Berry. Unveiled in spring 2026, the installation uses an interactive display and video mapping to show how the gallery’s life-size reconstruction of the choir fits within the church and to let visitors explore the stories depicted in its frescoes.  Two more installations are planned for the end of 2026. Light and sound will evoke the history of the medieval Château de Coucy, while an animated model of the Hôtel Biron, now the Musée Rodin, will follow the owner, servants and guests through the rooms of the 18th-century residence.  In 2027, for the Cité’s 20th anniversary, a new immersive room in the permanent exhibition will trace the evolution of Strasbourg’s historic center from antiquity to the present day.",
+    "fr": "For Architecture Augmented, we partnered with the Cité de l’Architecture et du Patrimoine to create a high-definition 3D model of the Romanesque church of Saint-Martin de Vic in Berry. Unveiled in spring 2026, the installation uses an interactive display and video mapping to show how the gallery’s life-size reconstruction of the choir fits within the church and to let visitors explore the stories depicted in its frescoes.  Two more installations are planned for the end of 2026. Light and sound will evoke the history of the medieval Château de Coucy, while an animated model of the Hôtel Biron, now the Musée Rodin, will follow the owner, servants and guests through the rooms of the 18th-century residence.  In 2027, for the Cité’s 20th anniversary, a new immersive room in the permanent exhibition will trace the evolution of Strasbourg’s historic center from antiquity to the present day."
+  },
+  "highlighted": false,
+  "thumbnailDate": {
+    "en": "2025",
+    "fr": "2025"
+  },
+  "actors": {
+    "en": "Cité de l'architecture et du patrimoine",
+    "fr": "Nom desCité de l'architecture et du patrimoine acteurs",
+    "logos": [
+      "/img/projects/2024architectureaugmentéecapa/capa_logo.jpg"
+    ]
+  }
+}
